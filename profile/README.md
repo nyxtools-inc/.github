@@ -24,10 +24,10 @@ NyxTools is not AI. It is a toolset engineered to extract the full potential of 
 
 | Product | What it is | Status | Access |
 |:---|:---|:---|:---|
-| **NyxTools-Pi** | Agent toolkit on Pi — Base launcher and extensions, Workflow route skills, and ControlPlane reasoning instructions. | ✓ Release | [nyxtools](https://github.com/nyxtools-inc/nyxtools) |
-| **NyxTools-Design** | VISUALSTANDARD and strict 2-tone theme packages (Obsidian, Ghostty, Wallpaper) in grey, black, and white. | ✓ Live | [nyx.tools/design](https://nyx.tools/design) · [Downloads](https://nyx.tools/dl-design) |
-| **NyxTools-Rust** | Native agent environment independent of Pi. | · In development | — |
-| **NyxTools-Apps** | Standalone applications for individual tasks. | · In development | — |
+| **NyxTools&#8209;Pi** | Agent toolkit on Pi — Base launcher and extensions, Workflow route skills, and ControlPlane reasoning instructions. | ✓&nbsp;Release | [Storefront](https://github.com/nyxtools-inc/nyxtools) |
+| **NyxTools&#8209;Design** | VISUALSTANDARD and strict 2-tone theme packages (Obsidian, Ghostty, Wallpaper) in grey, black, and white. | ✓&nbsp;Live | [Design](https://nyx.tools/design)&nbsp;·&nbsp;[Downloads](https://nyx.tools/dl-design) |
+| **NyxTools&#8209;Rust** | Native agent environment independent of Pi. | ·&nbsp;In&nbsp;development | — |
+| **NyxTools&#8209;Apps** | Standalone applications for individual tasks. | ·&nbsp;In&nbsp;development | — |
 
 ### Principles
 
